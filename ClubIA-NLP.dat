@@ -1,0 +1,55 @@
+NLP: 
+  -usescases
+     -systeme de recommendation
+     -analyse sentiment
+        -detection des projets
+     -classification de news de news
+Anglais
+    francais
+  projet NLP: Opensource
+    Pipeline NLP en wolof
+      -tokenizeur wolof
+      -correction automatique
+      -pos taging
+      -stopword
+      -lemmatization
+
+
+ Solution1:Approche  Dev
+         principe: Implementation des regles.
+ Solution2: Approche IA ML/DL
+         (RNN:LSTM,CNN+LSTM,BERT)
+        principe
+           Apprentissage supervise
+   Ex: Tokenisation
+   X=phrase, y=token1, token2, etc ...
+   Ex: Stemming
+   X=phrase, y=stemming1, stemming2, etc ...
+           -Approche IA LLM
+           idee: Utiliser les LLM pour gerer tous ce qui est preprocessing en langue local
+   
+
+-WolofBERT:1G de wolof
+  (livre, bible , coran, film)
+
+BERT(wiki anglais):fine tuning
+     -systeme de recommendation
+     -analyse sentiment
+     -detection des projets
+     -classification de news de news
+
+
+
+Groupe: BERT
+groupe:Dev
+Groupe:Pipeline  wolof
+groupe: Deep learning
+groupe: LLM wolof
+Meet ou rencontre: IFAN+Club
+:des documents qui explicite la formation des mots.(tokenization)
+-lemmization:
+  document ou a n a les mots et leurs racines  respectif
+  document qui precise comment les mots sont derivees;
+ -stopword:
+ Base de donnees des mots les plus frequents
+
